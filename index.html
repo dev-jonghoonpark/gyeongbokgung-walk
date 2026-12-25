@@ -20,6 +20,7 @@ nav{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;display:
 nav a,nav label{white-space:nowrap;font-size:13px;padding:5px 11px;border:1px solid var(--line);border-radius:99px;color:var(--ink);text-decoration:none;background:var(--card);cursor:pointer}
 nav label{border-color:var(--acc);color:var(--acc)}nav input{display:none}nav input:checked+label{background:var(--acc);color:#fff}
 h2{font-size:24px;margin:44px 0 4px;scroll-margin-top:60px}h2 small{font-size:14px;color:var(--mute);font-weight:400;margin-left:8px}
+.memo{max-width:65ch;margin:28px 0 20px}.memo h2{margin-top:0}.memo p{margin:10px 0 0}
 .anote{margin:6px 0 0;padding:10px 14px;border-left:3px solid var(--acc2);background:var(--card);border-radius:0 8px 8px 0;font-size:14px;max-width:70ch}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:70px}
@@ -43,6 +44,12 @@ body.onlyhan .card:not(.hashan){display:none}
 <main>
 <div id="map"></div>
 <p class="note">빨간 핀은 한자 현판이 있는 곳입니다. 핀이나 카드 번호를 누르면 사진과 위치를 볼 수 있습니다.</p>
+<section class="memo"><h2>돌아보고 나서</h2>
+<p>옛 건물들을 실컷 볼 수 있어서 좋았다. 개인적으로 단청을 좋아해서 처마 밑을 올려다보는 일이 많았다.</p>
+<p>외국인 관광객이 정말 많았다. 다만 붐비는 건 광화문과 근정전이 있는 앞쪽뿐이었고, 안쪽으로 깊숙이 들어갈수록 사람이 눈에 띄게 줄었다. 그 조용한 안쪽에서는 웨딩 기념 촬영을 하는 외국 분들이 많았는데, 특히 중국 분들이 많았다. 이분들은 이 궁궐을 어떤 느낌으로 보고 있을까 궁금했다.</p>
+<p>나도 기념사진을 한 장 남기고 싶었는데 결국 못 찍었다.</p>
+<p>한창 복원 공사를 하고 있는 곳들도 흥미롭게 봤다.</p>
+</section>
 <nav id="nav"><input type="checkbox" id="oh"><label for="oh">한자 있는 사진만</label></nav>
 <div id="list"></div>
 </main><div id="lb"><img></div>
