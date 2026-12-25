@@ -9,6 +9,7 @@
 header{max-width:1200px;margin:0 auto;padding:40px 16px 12px}
 h1{font-size:clamp(28px,5vw,44px);margin:0 0 4px;letter-spacing:-.02em;text-wrap:balance}
 .sub{color:var(--mute)}
+.intro{max-width:60ch;margin:16px 0 0;font-size:17px}
 .stats{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px}
 .stat b{display:block;font-size:22px;font-variant-numeric:tabular-nums}.stat span{font-size:13px;color:var(--mute)}
@@ -38,10 +39,10 @@ body.onlyhan .card:not(.hashan){display:none}
 .pin.h{background:#a8322a}
 .pop img{width:180px;border-radius:6px;display:block;margin-bottom:6px}.pop b{font-size:14px}.pop .hh{font-size:20px;font-family:"Songti SC",serif}
 </style></head><body>
-<header><h1>경복궁 답사 기록</h1><div class="sub" id="sub"></div><div class="stats" id="stats"></div></header>
+<header><h1>경복궁 답사 기록</h1><div class="sub" id="sub"></div><p class="intro">평소 광화문 근처에는 종종 오지만, 정작 광화문 안쪽의 경복궁은 제대로 돌아본 적이 없었다. 그래서 하루 시간을 내어 한 바퀴 돌아봤다.</p><div class="stats" id="stats"></div></header>
 <main>
 <div id="map"></div>
-<p class="note">폰 GPS가 궁 안에서 자주 멈추거나 튀어서, 핀은 현판으로 확인한 건물의 실제 위치(OpenStreetMap 좌표)에 놓았고 이름 없는 스팟은 앞뒤 스팟 사이에 배치했습니다. 선은 촬영 순서대로 이은 동선입니다. 빨간 핀은 한자 현판이 있는 스팟. 핀을 누르면 사진이, 카드의 번호를 누르면 지도 위치가 열립니다.</p>
+<p class="note">빨간 핀은 한자 현판이 있는 곳입니다. 핀이나 카드 번호를 누르면 사진과 위치를 볼 수 있습니다.</p>
 <nav id="nav"><input type="checkbox" id="oh"><label for="oh">한자 있는 사진만</label></nav>
 <div id="list"></div>
 </main><div id="lb"><img></div>
